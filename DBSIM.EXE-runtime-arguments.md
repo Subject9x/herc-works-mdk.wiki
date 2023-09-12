@@ -1,5 +1,5 @@
 ### Notes
-The exe seems to parse a list of arguments passed from the windows task (as spawned by SHELL.exe). Some of these have been documented elsewhere, but what I've seen in the disassembly is a wider list of params that get searched for.
+The exe seems to parse a list of arguments passed from the windows task (as spawned by SHELL.exe). Some of these have been documented elsewhere, but what I've seen in the disassembly is a wider list of params that get searched for. I've tried to trigger some of these via cmd-line with moderate success.
 
 0045e73c - MAIN_RUNTIME_ARGS(int param_1, char **param_2)
 
